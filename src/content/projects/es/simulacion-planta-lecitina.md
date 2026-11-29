@@ -73,8 +73,7 @@ Migración a arquitectura cliente-servidor en dos VMs corriendo en servidor (VM 
 ![Bloques](./imgs/arquitectura_simulador_lecitina_v1_bloques.png)
 
 ![Net2PLCSIM](/net2plcsim_belg.png)
-
-*Net2PLCSIM*
+\n*Net2PLCSIM*
 
 ![Simatic Manager](/step7_belg.png)
 *Simatic Manager*
