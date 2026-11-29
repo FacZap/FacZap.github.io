@@ -17,8 +17,8 @@ export const projects = [
       en: 'Development of a lecithin plant simulation for operator training.',
     },
     description: {
-      es: 'PROYECTO LABORAL: Desarrollo remoto, de punta a punta, de una simulación que reemplaza toda la E/S física para validar la lógica de control, probar pantallas y capacitar operadores sin hardware de campo. STEP 7 Classic con PLCSIM (S7-400) como PLC virtual, iFIX como SCADA/HMI y NetToPLCSim como puente (TCP 102), sobre dos máquinas virtuales. Resultado: secuencias de control batch validadas con menor riesgo antes de la puesta en marcha en campo.',
-      en: 'WORK PROJECT: Remote, end-to-end development of a simulation that replaces all physical I/O to validate control logic, test screens and train operators with no field hardware. STEP 7 Classic with PLCSIM (S7-400) as the virtual PLC, iFIX as SCADA/HMI and NetToPLCSim as the bridge (TCP 102), across two virtual machines. Outcome: batch control sequences validated with lower risk before field commissioning.',
+      es: 'PROYECTO LABORAL: Desarrollo remoto, de punta a punta, de una simulación que reemplaza toda la E/S física de una planta de lecitina, con el objetivo de capacitar operadores en el correcto funcionamiento de la planta y resolución de escenarios problemáticos. STEP 7 Classic con PLCSIM (S7-400) como PLC virtual, iFIX como SCADA/HMI y NetToPLCSim como puente (TCP 102), sobre dos máquinas virtuales.',
+      en: 'WORK PROJECT: Remote, end-to-end development of a simulation that replaces all of the physical I/O of a lecithin plant, with the goal of training operators in the correct operation of the plant and in resolving problem scenarios. STEP 7 Classic with PLCSIM (S7-400) as the virtual PLC, iFIX as SCADA/HMI, and NetToPLCSim as the bridge (TCP 102), running on two virtual machines.'
     },
     tags: ['STEP 7', 'S7-PLCSIM', 'iFIX', 'NetToPLCSim', 'Siemens', 'Simulation', 'SCADA', 'PLC', 'Operator Training', 'Remote Work'],
     docu: '',
