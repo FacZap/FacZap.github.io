@@ -72,8 +72,11 @@ Migración a arquitectura cliente-servidor en dos VMs corriendo en servidor (VM 
 
 ![Bloques](./imgs/arquitectura_simulador_lecitina_v1_bloques.png)
 
-![Net2PLCSIM](/net2plcsim_belg.png)
-\n*Net2PLCSIM*
+
+<div style="width: 100%;">
+  <img src="/net2plcsim_belg.png" alt="Net2PLCSIM" style="width: 100%; height: auto; display: block;">
+  <p style="font-style:italic">Net2PLCSIM</p>
+</div>
 
 ![Simatic Manager](/step7_belg.png)
 *Simatic Manager*
@@ -94,3 +97,6 @@ Migración a arquitectura cliente-servidor en dos VMs corriendo en servidor (VM 
 
 ![Vacuum](/vacuum_belg.png)
 *Sección con los eyectores de vapor (EL105A/B, EL905A/B) y condensadores que generan el vacío del secador, más el separador de fases EL906A/B/C.*
+
+![Pop-up Control](/control_belg.png)
+*Menu de control de estados de planta y ejecución de escenarios*
