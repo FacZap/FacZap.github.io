@@ -62,12 +62,13 @@ Migración a arquitectura cliente-servidor en dos VMs corriendo en servidor (VM 
 ## Entrenamiento y validación
  
 - 5 escenarios de falla pensados para entrenar operadores: vibración, descarga bloqueada, vacío, falta de ácido y baja temperatura.
+    - Los escenarios ...
 - Validado y ajustado con el cliente y los operadores de planta mediante un proceso iterativo de comunicación y correcciones.
 
 # Figuras
 
 ![Protocolos](./imgs/arquitectura_simulador_lecitina_v2_protocolos.png)
-*Protocolos*
+*Arquitectura - Protocolos utilizados*
 
 ![Bloques](./imgs/arquitectura_simulador_lecitina_v1_bloques.png)
 
