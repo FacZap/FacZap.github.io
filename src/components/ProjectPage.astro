@@ -15,6 +15,7 @@ const Content = entry && (await render(entry)).Content;
 <Base lang={lang} title={p.title[lang]} description={p.description[lang]}>
   <article class="container narrow">
     <p><a href={localePath(lang, '/projects/')}>{s['projects.back']}</a></p>
+    <a href={switchPath(lang, Astro.url.pathname)}>{s['lang.switch']}</a>
     <h1>{p.title[lang]}</h1>
     <p class="muted">{p.description[lang]}</p>
     <p class="tags">{p.tags.map((tag) => <span>{tag}</span>)}</p>
@@ -26,6 +27,7 @@ const Content = entry && (await render(entry)).Content;
     </p>
     {Content && <div class="body"><Content /></div>}
     <dialog id="zoom"><img alt="" /></dialog>
+    <button id="to-top" type="button" aria-label={s['projects.top']} title={s['projects.top']}>↑</button>
     <p class="muted meta"><a href={switchPath(lang, Astro.url.pathname)}>{s['lang.switch']}</a></p>
   </article>
 </Base>
@@ -40,6 +42,15 @@ const Content = entry && (await render(entry)).Content;
       dlg.showModal();
     }));
   dlg.addEventListener('click', () => dlg.close()); // Esc lo maneja <dialog>
+
+  const top = document.getElementById('to-top')!;
+  const onScroll = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    top.classList.toggle('show', max > 0 && scrollY / max > 0.1);
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  top.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
 </script>
 
 <style>
@@ -49,9 +60,19 @@ const Content = entry && (await render(entry)).Content;
   .tags span { border: 1px solid var(--border); border-radius: 3px; padding: 0.1rem 0.5rem; }
   .links { display: flex; gap: 1rem; }
   .body :global(img) { max-width: 100%; height: auto; border-radius: 6px; cursor: zoom-in; }
+  .body :global(div > p > img) { width: 100%; display: block; } /* full-width images wrapped in a <div> in markdown */
   #zoom { padding: 0; border: none; background: none; max-width: 95vw; max-height: 95vh; cursor: zoom-out; }
   #zoom::backdrop { background: rgb(0 0 0 / 0.8); }
   #zoom img { display: block; max-width: 95vw; max-height: 95vh; }
+  #to-top {
+    position: fixed; left: 50%; translate: -50% 0; bottom: 1rem; z-index: 10;
+    width: 2.75rem; height: 2.75rem; border-radius: 50%;
+    border: 1px solid var(--border); background: var(--bg); color: var(--accent);
+    font-size: 1.25rem; cursor: pointer;
+    opacity: 0; visibility: hidden; transition: opacity 0.2s, visibility 0.2s;
+  }
+  #to-top.show { opacity: 1; visibility: visible; }
+  #to-top:hover { border-color: var(--accent); }
   .body :global(pre) { padding: 1rem; border-radius: 6px; overflow-x: auto; }
   .body :global(table) { border-collapse: collapse; display: block; overflow-x: auto; }
   .body :global(th), .body :global(td) { border: 1px solid var(--border); padding: 0.4rem 0.6rem; }

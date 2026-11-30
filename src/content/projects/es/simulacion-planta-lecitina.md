@@ -67,36 +67,38 @@ Migración a arquitectura cliente-servidor en dos VMs corriendo en servidor (VM 
 
 # Figuras
 
-![Protocolos](./imgs/arquitectura_simulador_lecitina_v2_protocolos.png)
+![Protocolos](../imgs/arquitectura_simulador_lecitina_v2_protocolos.png)
 *Arquitectura - Protocolos utilizados*
 
-![Bloques](./imgs/arquitectura_simulador_lecitina_v1_bloques.png)
+![Bloques](../imgs/arquitectura_simulador_lecitina_v1_bloques.png)
 
 
 <div style="width: 100%;">
-  <img src="/net2plcsim_belg.png" alt="Net2PLCSIM" style="width: 100%; height: auto; display: block;">
+
+![Net2PLCSIM](../imgs/net2plcsim_belg.png)
+
   <p style="font-style:italic">Net2PLCSIM</p>
 </div>
 
-![Simatic Manager](/step7_belg.png)
+![Simatic Manager](../imgs/step7_belg.png)
 *Simatic Manager*
 
-![Six Driver](/six_belg.png)
+![Six Driver](../imgs/six_belg.png)
 *Six Driver*
 
 ## Capturas de pantalla del SCADA (por áreas)
 
-![Gums](/gums_belg.png)
+![Gums](../imgs/gums_belg.png)
 *Sección donde se manejan las gomas, el aceite ácido y el alimento al secador.*
 
-![Dryer](/dryer_belg.png)
+![Dryer](../imgs/dryer_belg.png)
 *Sección donde la lecitina se seca al vacío (EL903) y se enfría (EL904).*
 
-![Storage](/storage_belg.png)
+![Storage](../imgs/storage_belg.png)
 *Sección con los tanques de producto terminado (ZL901-903) y la carga a camiones.*
 
-![Vacuum](/vacuum_belg.png)
+![Vacuum](../imgs/vacuum_belg.png)
 *Sección con los eyectores de vapor (EL105A/B, EL905A/B) y condensadores que generan el vacío del secador, más el separador de fases EL906A/B/C.*
 
-![Pop-up Control](/control_belg.png)
+![Pop-up Control](../imgs/control_belg.png)
 *Menu de control de estados de planta y ejecución de escenarios*
