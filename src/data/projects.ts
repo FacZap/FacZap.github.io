@@ -24,7 +24,7 @@ export const projects = [
     docu: '',
   },
   {
-    slug: 'puesta-en-marcha-extr-uberlandia',
+    slug: 'comisionamiento-uberlandia',
     title: {
       es: 'PROYECTO LABORAL: Puesta en marcha en una planta agroindustrial (Uberlândia, Brasil)',
       en: 'WORK PROJECT: Commissioning at an agro-industrial plant (Uberlândia, Brazil)',
