@@ -42,6 +42,13 @@ DIBUJO PANTALLAS SCADA
 RELEVO P&IDs, LISTADO EQUIPOS, DIAGRAMAS BURBUJAS (INTERLOCKS)
 FEEDBACK
 
+CARGA MASIVA
+TRABAJO Y EDICION EN GRUPO DEL PLC (version control, PR)
+
+-comissioning-
+Testing multihorario multiidioma en campo y CCM
+PI SYSTEM
+
 <div style="width: 100%;">
 
 ![Planta](../imgs/Uberlandia-Fotos/planta3-logo.jpg)
