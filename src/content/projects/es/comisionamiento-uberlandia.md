@@ -1,7 +1,5 @@
 # Reingeniería de control y SCADA: Extracción Cargill Uberlândia
 
-Dec 17, 2026 · @Facundo
-
 ## Resumen
 
 Reingeniería completa del control y del SCADA de la planta de Extracción de Cargill en Uberlândia, con reescritura de PLC y SCADA sobre PlantPAx v5.0.
